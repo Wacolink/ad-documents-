@@ -1,6 +1,6 @@
 # Security policy
 
-Report security issues privately to the repository maintainer: mohamedmahersaid (GitHub account) or email: [REDACTED_CONTACT].
+Report security issues privately to the repository maintainer: wacolink (GitHub account) or email: [REDACTED_CONTACT].
 
 Responsible disclosure timeline:
 - Acknowledge within 3 business days.
