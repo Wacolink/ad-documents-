@@ -22,4 +22,4 @@ License
 This project is licensed under the MIT License — see LICENSE.
 
 Maintainers
-- @mohamedmahersaid
+- @WACOLINK
